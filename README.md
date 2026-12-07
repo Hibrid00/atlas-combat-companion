@@ -20,21 +20,21 @@ Tested with Atlas VTT 0.22.x. Works with English and Spanish statblocks, and the
 **Damage types**: resistances, vulnerabilities and immunities from the target's statblock (`damage_resistances`, `damage_vulnerabilities`, `damage_immunities`) halve, double or cancel each part of the damage separately.
 
 **Area spells with saves**
-- A **ðŸ”¥ Cast on the map** button appears next to area spells and traits in Atlas' statblock view ("20-foot-radius sphereâ€¦ DC 15 Dexterity saving throwâ€¦ half as much damage").
-- Or use the **ðŸ”¥ Area** button on the map. It lists the areas in the selected token's statblock plus presets (Fireball, Burning Hands, Thunderwave, Lightning Bolt, Cone of Cold, Sleep, Grease), and every field can be edited.
-- Draw the template with Atlas' measure tool. The plugin snaps it to the exact size, shows who is inside (hidden tokens included) so you can untick anyone, rolls each save with that creature's bonus and applies the damage. It also turns on Atlas' animated template effect (fire, frost, lightningâ€¦) and adds a short burst.
+- A **🔥 Cast on the map** button appears next to area spells and traits in Atlas' statblock view ("20-foot-radius sphere… DC 15 Dexterity saving throw… half as much damage").
+- Or use the **🔥 Area** button on the map. It lists the areas in the selected token's statblock plus presets (Fireball, Burning Hands, Thunderwave, Lightning Bolt, Cone of Cold, Sleep, Grease), and every field can be edited.
+- Draw the template with Atlas' measure tool. The plugin snaps it to the exact size, shows who is inside (hidden tokens included) so you can untick anyone, rolls each save with that creature's bonus and applies the damage. It also turns on Atlas' animated template effect (fire, frost, lightning…) and adds a short burst.
 
 **Healing**: traits and spells that restore HP ("regains 2d4 + 2 hit points") are applied to the caster, or to the token you click if it targets someone else.
 
-**Â± HP**: select tokens and type a number or a formula to damage them (optionally with a damage type), heal them or give them temporary HP. Temporary HP is spent before HP and shows as a blue bar under the token.
+**± HP**: select tokens and type a number or a formula to damage them (optionally with a damage type), heal them or give them temporary HP. Temporary HP is spent before HP and shows as a blue bar under the token.
 
 Every result appears as a small card on the map and in Atlas' dice log.
 
 ## Install (beta, with BRAT)
 
 1. Install **BRAT** from Obsidian's community plugins.
-2. BRAT â†’ *Add beta plugin* â†’ paste `https://github.com/Hibrid00/atlas-combat-companion`.
-3. Enable **Atlas Combat Companion** in *Settings â†’ Community plugins*.
+2. BRAT → *Add beta plugin* → paste `https://github.com/Hibrid00/atlas-combat-companion`.
+3. Enable **Atlas Combat Companion** in *Settings → Community plugins*.
 
 Manual install: copy `main.js`, `manifest.json` and `styles.css` from the latest release to `<your vault>/.obsidian/plugins/atlas-combat-companion/`.
 
@@ -44,7 +44,7 @@ Atlas' standard statblock frontmatter: `ac`, `hp`, `stats`, `saves`, `actions`, 
 
 ## Settings
 
-Language Â· targeted attacks on/off Â· automatic healing on/off Â· critical hit rule Â· roll with Atlas' dice Â· burst effect Â· remove the template after resolving Â· write to Atlas' dice log Â· seconds to pick a target.
+Language · targeted attacks on/off · automatic healing on/off · critical hit rule · roll with Atlas' dice · burst effect · remove the template after resolving · write to Atlas' dice log · seconds to pick a target.
 
 ## Feedback
 
@@ -52,9 +52,9 @@ Bugs and ideas are welcome in the issues or in the Atlas VTT Discord (#-showcase
 
 ---
 
-### En espaÃ±ol
+### En español
 
-Automatiza el combate en Atlas VTT. Tiras un ataque desde la ficha, clicas al objetivo, y el plugin lo compara con su CA, tira el daÃ±o con los dados de Atlas y resta los PG. Con las Ã¡reas (bola de fuego, cono de frÃ­oâ€¦) colocas la plantilla, cada criatura de dentro tira su salvaciÃ³n y se aplica el daÃ±o, la mitad si salva. Tiene en cuenta resistencias e inmunidades y PG temporales. Lee fichas en espaÃ±ol y en inglÃ©s, y la interfaz sale en el idioma de Obsidian.
+Automatiza el combate en Atlas VTT. Tiras un ataque desde la ficha, clicas al objetivo, y el plugin lo compara con su CA, tira el daño con los dados de Atlas y resta los PG. Con las áreas (bola de fuego, cono de frío…) colocas la plantilla, cada criatura de dentro tira su salvación y se aplica el daño, la mitad si salva. Tiene en cuenta resistencias e inmunidades y PG temporales. Lee fichas en español y en inglés, y la interfaz sale en el idioma de Obsidian.
 
 ## License
 
