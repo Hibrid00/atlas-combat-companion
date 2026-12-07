@@ -1,0 +1,9 @@
+{
+  "id": "atlas-combat-companion",
+  "name": "Atlas Combat Companion",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.7",
+  "description": "Targeted attacks, damage, healing and area spells with saves for Atlas VTT: click a target, it checks AC, rolls damage with Atlas dice and updates HP. Works alongside Atlas without modifying it.",
+  "author": "Jaime",
+  "isDesktopOnly": false
+}
